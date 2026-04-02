@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Hello, I'm <span>Vinod Kumar</span></h2>
+    <p>Frontend-Backend Developer</p>
+    <button onclick="scrollToProjects()">View Projects</button>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate developer skilled in HTML, CSS,JavaScript,Reactjs ,Nodejs,Expressjs and mongoDb, <br> 
+      I build responsive and user-friendly websites.
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+      <div class="card">
+        <h3>Weather App</h3>
+        <p>Shows live weather using API.</p>
+        <button onclick="openProject('https://example.com')">View</button>
+      </div>
+
+      <div class="card">
+        <h3>Currency Converter</h3>
+        <p>Shows the exchange rate of currencies</p>
+        <button onclick="openProject('https://www.youtube.com')">View</button>
+      </div>
+
+      <div class="card">
+        <h3>Blinkit Website</h3>
+        <p>Quick-commerce website <br>delevering products</p>
+        <button onclick="openProject('https://example.com')">View</button>
+      </div>
+      <div class="card">
+        <h3>Apple Music </h3>
+        <p>Plays soulful & refreshing songs</p>
+        <button onclick="openProject('https://example.com')">View</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <h2>call us:8178951032
+      <br>
+      email:vind98@gmail.com
+
+    </h2>
+    
+
+    <!-- <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p> -->
+  </section>
+
+  <footer>
+    <p style="font-style:italic;">© 2026 vinod kumar.
+
+Crafted with passion for building modern, responsive, and user-friendly web experiences
+Built using HTML, CSS, JavaScript & modern web technologies</p>
+  </footer>
+
+</body>
+</html>
